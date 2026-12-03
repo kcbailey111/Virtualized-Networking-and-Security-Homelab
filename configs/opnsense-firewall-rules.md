@@ -49,3 +49,5 @@ Sanitized configuration summary for VM `101 (OPNsense)` running on Proxmox VE (`
 ![OPNsense Firewall Rules overview showing LAN, LAB_DMZ, and USER_LAN interface rules](<../docs/screenshots/OPNsense-Screenshots/Screenshot 2026-12-03 080746.png>)
 
 ![OPNsense Firewall Live View log showing LAB_DMZ block entries and LAN pass entries](<../docs/screenshots/OPNsense-Screenshots/Screenshot 2026-12-03 072225.png>)
+
+![Verificaton of VLAN Port Tags and Configurations](<../docs/screenshots/OPNsense-Screenshots/Screenshot 2026-12-03 080844.png>)
