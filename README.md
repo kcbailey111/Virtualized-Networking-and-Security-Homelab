@@ -43,13 +43,10 @@ A bare-metal virtualization and network security homelab built to practice Type-
   - Enable 802.1Q VLAN awareness on `vmbr0` for single-cable trunking.
   - Deploy `ubuntu-lab` VM, detach install media, and capture `fresh-install` snapshot.
   - Stage `OPNsense` firewall VM (`101`) with `host` CPU passthrough for future VPN acceleration.
-- [ ] **Phase 2: Multi-VLAN Segmentation & Firewalling**
+- [x] **Phase 2: Multi-VLAN Segmentation & Firewalling**
   - Install OPNsense and configure Router-on-a-Stick VLANs (Management, User LAN, Isolated Lab/DMZ).
   - Configure matching 802.1Q trunk and access ports on the managed switch.
   - Enforce least-privilege inter-VLAN firewall rules and local DHCP/DNS.
-- [ ] **Phase 3: Network Traffic Analysis & Detection**
-  - Deploy Wireshark, `tcpdump`, and Zeek on `ubuntu-lab` for packet and protocol log analysis.
-  - Build Python-based Network Anomaly and DNS Exfiltration detection scripts.
 
 ## Repository Structure
 
@@ -57,5 +54,5 @@ A bare-metal virtualization and network security homelab built to practice Type-
 - [`docs/troubleshooting-log.md`](docs/troubleshooting-log.md) — Real-world hardware, BIOS, and networking issues resolved during the build.
 - `docs/screenshots/` — Proxmox and lab screenshots referenced by the docs.
 - `diagrams/` — Network topology diagrams.
-- `configs/` — *(Planned)* Sanitized OPNsense firewall rules and switch VLAN port tables.
-- `projects/` — *(Planned)* Traffic analysis investigations and Python security tools.
+- `configs/` — *(Completed)* Sanitized OPNsense firewall rules and switch VLAN port tables.
+
